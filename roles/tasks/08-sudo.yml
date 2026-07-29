@@ -1,0 +1,4 @@
+---
+- name: Placeholder for sudo configuration
+  debug:
+    msg: "08-sudo.yml loaded successfully"
